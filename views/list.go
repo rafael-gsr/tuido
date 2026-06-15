@@ -30,7 +30,15 @@ func (ListHandler) View(td todo.Todo) string {
 	title := "List"
 
 	if len(td.List) == 0 {
-		empty := styles.EmptyListStyles.Render("== empty ==")
+		empty := "== empty =="
+
+		isListFocused := td.Tab == constants.ListTab
+		if isListFocused {
+			empty = styles.FocusedListItemStyles.Render(empty)
+		} else {
+			empty = styles.EmptyListStyles.Render(empty)
+		}
+
 		return fmt.Sprintf("%s \n%s\n", title, empty)
 	}
 
