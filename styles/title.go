@@ -5,6 +5,6 @@ import (
 )
 
 var (
-	TitleStyles    = lipgloss.NewStyle().Bold(true).Foreground(lipgloss.BrightWhite).Background(lipgloss.Darken(lipgloss.White, 0.8))
+	TitleStyles    = lipgloss.NewStyle().Bold(true).Foreground(lipgloss.BrightWhite).Underline(true).Blink(true)
 	SubtitleStyles = lipgloss.NewStyle().Foreground(lipgloss.Darken(lipgloss.BrightWhite, 0.5)).Italic(true)
 )
