@@ -4,8 +4,8 @@ package template
 import (
 	"fmt"
 
-	"todo/constants"
-	"todo/styles"
+	"todo/application/constants"
+	"todo/ui/styles"
 )
 
 func processCommands(commands [][2]string) string {

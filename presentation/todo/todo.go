@@ -5,8 +5,8 @@ import (
 	"errors"
 	"fmt"
 
-	"todo/constants"
-	"todo/template"
+	"todo/application/constants"
+	"todo/ui/template"
 
 	"charm.land/bubbles/v2/textinput"
 	tea "charm.land/bubbletea/v2"

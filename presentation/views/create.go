@@ -4,7 +4,7 @@ package views
 import (
 	"errors"
 
-	"todo/todo"
+	"todo/presentation/todo"
 
 	tea "charm.land/bubbletea/v2"
 )

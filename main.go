@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"os"
 
-	"todo/todo"
-	"todo/views"
+	"todo/presentation/todo"
+	"todo/presentation/views"
 
 	tea "charm.land/bubbletea/v2"
 )

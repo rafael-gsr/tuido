@@ -1,8 +1,8 @@
 package template
 
 import (
-	"todo/constants"
-	"todo/styles"
+	"todo/application/constants"
+	"todo/ui/styles"
 )
 
 func TabView(t constants.Tab) string {

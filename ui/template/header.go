@@ -3,7 +3,7 @@ package template
 import (
 	"fmt"
 
-	"todo/styles"
+	"todo/ui/styles"
 )
 
 func HeaderView() string {

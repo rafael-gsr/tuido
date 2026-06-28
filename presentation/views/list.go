@@ -4,9 +4,9 @@ import (
 	"fmt"
 	"slices"
 
-	"todo/constants"
-	"todo/styles"
-	"todo/todo"
+	"todo/application/constants"
+	"todo/presentation/todo"
+	"todo/ui/styles"
 
 	tea "charm.land/bubbletea/v2"
 	"charm.land/lipgloss/v2"
